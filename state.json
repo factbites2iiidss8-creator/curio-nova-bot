@@ -146,13 +146,20 @@
    "id": "1hVY0ypjt-c",
    "at": "2026-12-02T16:58:00Z",
    "theme": "engineering"
+  },
+  {
+   "topic": "Red blood cells made every second",
+   "title": "Your Body Makes Millions of Cells Every Second",
+   "id": "Re7Fvy24N0w",
+   "at": "2026-12-03T16:58:00Z",
+   "theme": "body"
   }
  ],
  "scheduled": [
-  "2026-11-29T14:59:00Z",
   "2026-11-30T17:03:00Z",
   "2026-12-01T17:00:00Z",
-  "2026-12-02T16:58:00Z"
+  "2026-12-02T16:58:00Z",
+  "2026-12-03T16:58:00Z"
  ],
  "log": [
   {
@@ -259,6 +266,11 @@
    "t": "2026-11-30T22:40:09Z",
    "id": "1hVY0ypjt-c",
    "title": "Your Body Makes Millions of Cells Every Second"
+  },
+  {
+   "t": "2026-12-01T15:58:45Z",
+   "id": "Re7Fvy24N0w",
+   "title": "Your Body Makes Millions of Cells Every Second"
   }
  ],
  "gfx_hist": [
@@ -283,7 +295,14 @@
   "bars3d:Skin Cells/Red Blood Cells/Liver Cells",
   "globe:BLOOD VESSEL NETWORK",
   "city3d:Depletion without marrow",
-  "kinetic_text:"
+  "kinetic_text:",
+  "kinetic_text:",
+  "city3d:Red blood cells",
+  "big_number:",
+  "kinetic_text:",
+  "globe:",
+  "flow:STEP BY STEP",
+  "tower3d:"
  ],
- "gfx_bg": "blueprint"
+ "gfx_bg": "rays"
 }
