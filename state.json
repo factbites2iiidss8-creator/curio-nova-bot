@@ -167,13 +167,21 @@
    "id": "qLFEZuWvoQw",
    "at": "2026-12-05T14:59:00Z",
    "theme": "fantasy"
+  },
+  {
+   "topic": "All Planets Fit Between Earth and Moon",
+   "title": "space facts that sound fake: planets fit between Earth and Moon",
+   "id": "rW9aruJawjE",
+   "at": "2026-12-06T14:59:00Z",
+   "theme": "space"
   }
  ],
  "scheduled": [
   "2026-12-02T16:58:00Z",
   "2026-12-03T16:58:00Z",
   "2026-12-04T17:04:00Z",
-  "2026-12-05T14:59:00Z"
+  "2026-12-05T14:59:00Z",
+  "2026-12-06T14:59:00Z"
  ],
  "log": [
   {
@@ -295,6 +303,11 @@
    "t": "2026-12-03T17:27:11Z",
    "id": "qLFEZuWvoQw",
    "title": "Your Body Makes Millions of Cells Every Second"
+  },
+  {
+   "t": "2026-12-04T09:57:15Z",
+   "id": "rW9aruJawjE",
+   "title": "space facts that sound fake: planets fit between Earth and Moon"
   }
  ],
  "gfx_hist": [
@@ -340,7 +353,16 @@
   "bars3d:Red Blood Cell/Skin Cell/Stomach Cell",
   "globe:BODY OXYGEN CIRCUIT",
   "city3d:Blood Depletion",
-  "kinetic_text:"
+  "kinetic_text:",
+  "kinetic_text:",
+  "orbit:Moon/EARTH-MOON GAP",
+  "planets3d:Earth/Moon",
+  "bars3d:Jupiter/Saturn",
+  "planets3d:Uranus/Neptune/Venus",
+  "flow:STEP BY STEP",
+  "orbit:Moon/Planet Row/REMAINING GAP",
+  "sea3d:Saturn/Earth",
+  "big_number:miles combined"
  ],
- "gfx_bg": "rays"
+ "gfx_bg": "waves"
 }
