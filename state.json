@@ -174,14 +174,21 @@
    "id": "rW9aruJawjE",
    "at": "2026-12-06T14:59:00Z",
    "theme": "space"
+  },
+  {
+   "topic": "Earth Water Volume to Scale",
+   "title": "Strange facts about the ocean: Earth's Water to Scale",
+   "id": "H8fD4j7iAgA",
+   "at": "2026-12-07T17:00:00Z",
+   "theme": "fantasy"
   }
  ],
  "scheduled": [
-  "2026-12-02T16:58:00Z",
   "2026-12-03T16:58:00Z",
   "2026-12-04T17:04:00Z",
   "2026-12-05T14:59:00Z",
-  "2026-12-06T14:59:00Z"
+  "2026-12-06T14:59:00Z",
+  "2026-12-07T17:00:00Z"
  ],
  "log": [
   {
@@ -308,6 +315,11 @@
    "t": "2026-12-04T09:57:15Z",
    "id": "rW9aruJawjE",
    "title": "space facts that sound fake: planets fit between Earth and Moon"
+  },
+  {
+   "t": "2026-12-05T11:56:42Z",
+   "id": "H8fD4j7iAgA",
+   "title": "Strange facts about the ocean: Earth's Water to Scale"
   }
  ],
  "gfx_hist": [
@@ -362,7 +374,18 @@
   "flow:STEP BY STEP",
   "orbit:Moon/Planet Row/REMAINING GAP",
   "sea3d:Saturn/Earth",
-  "big_number:miles combined"
+  "big_number:miles combined",
+  "planets3d:Earth",
+  "globe:71% WATER COVERAGE",
+  "planetary_water_drain:",
+  "bars3d:Oceans/Ice Sheets/Groundwater",
+  "big_number:across",
+  "map_compare:Texas/California",
+  "planets3d:Dry Earth/All Water",
+  "tower3d:Mariana Trench",
+  "globe:THIN ROCK FILM",
+  "orbit:Mercury/Venus/Earth/FACT BITES",
+  "kinetic_text:"
  ],
- "gfx_bg": "waves"
+ "gfx_bg": "blueprint"
 }
