@@ -181,14 +181,21 @@
    "id": "H8fD4j7iAgA",
    "at": "2026-12-07T17:00:00Z",
    "theme": "fantasy"
+  },
+  {
+   "topic": "Mercury Closest Planet Neighbor",
+   "title": "planet facts: Which Planet Is Actually Closest to Earth?",
+   "id": "mUjQCx2Ad_0",
+   "at": "2026-12-08T17:01:00Z",
+   "theme": "space"
   }
  ],
  "scheduled": [
-  "2026-12-03T16:58:00Z",
   "2026-12-04T17:04:00Z",
   "2026-12-05T14:59:00Z",
   "2026-12-06T14:59:00Z",
-  "2026-12-07T17:00:00Z"
+  "2026-12-07T17:00:00Z",
+  "2026-12-08T17:01:00Z"
  ],
  "log": [
   {
@@ -320,6 +327,11 @@
    "t": "2026-12-05T11:56:42Z",
    "id": "H8fD4j7iAgA",
    "title": "Strange facts about the ocean: Earth's Water to Scale"
+  },
+  {
+   "t": "2026-12-06T12:02:45Z",
+   "id": "mUjQCx2Ad_0",
+   "title": "planet facts: Which Planet Is Actually Closest to Earth?"
   }
  ],
  "gfx_hist": [
@@ -385,7 +397,18 @@
   "tower3d:Mariana Trench",
   "globe:THIN ROCK FILM",
   "orbit:Mercury/Venus/Earth/FACT BITES",
+  "kinetic_text:",
+  "planets3d:Earth/Venus/Mars",
+  "bars3d:Venus (Min)/Mars (Min)/Mercury (Min)",
+  "big_number:of the time",
+  "orbit:Mercury/Venus/Earth/SOLAR SYSTEM ORBITS",
+  "orbital_geometry_mercury:",
+  "planets3d:Sun/Venus (Opposite Side)",
+  "orbit:Mercury/TIGHT INNER CIRCLE",
+  "globe:EARTH PERSPECTIVE",
+  "kinetic_text:",
+  "bars3d:Mercury/Venus/Mars",
   "kinetic_text:"
  ],
- "gfx_bg": "blueprint"
+ "gfx_bg": "stars"
 }
