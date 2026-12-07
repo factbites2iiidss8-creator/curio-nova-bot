@@ -188,14 +188,21 @@
    "id": "mUjQCx2Ad_0",
    "at": "2026-12-08T17:01:00Z",
    "theme": "space"
+  },
+  {
+   "topic": "Tuned Mass Dampers in Skyscrapers",
+   "title": "How skyscrapers survive earthquakes with a giant ball",
+   "id": "Ftm2E7EeazY",
+   "at": "2026-12-09T17:04:00Z",
+   "theme": "engineering"
   }
  ],
  "scheduled": [
-  "2026-12-04T17:04:00Z",
   "2026-12-05T14:59:00Z",
   "2026-12-06T14:59:00Z",
   "2026-12-07T17:00:00Z",
-  "2026-12-08T17:01:00Z"
+  "2026-12-08T17:01:00Z",
+  "2026-12-09T17:04:00Z"
  ],
  "log": [
   {
@@ -332,6 +339,11 @@
    "t": "2026-12-06T12:02:45Z",
    "id": "mUjQCx2Ad_0",
    "title": "planet facts: Which Planet Is Actually Closest to Earth?"
+  },
+  {
+   "t": "2026-12-07T13:11:30Z",
+   "id": "Ftm2E7EeazY",
+   "title": "How skyscrapers survive earthquakes with a giant ball"
   }
  ],
  "gfx_hist": [
@@ -408,7 +420,17 @@
   "globe:EARTH PERSPECTIVE",
   "kinetic_text:",
   "bars3d:Mercury/Venus/Mars",
-  "kinetic_text:"
+  "kinetic_text:",
+  "city3d:Taipei 101",
+  "globe:EARTHQUAKE ZONES",
+  "tower3d:Taipei 101",
+  "big_number:pounds of steel",
+  "bars3d:Damper Sphere/4x Jumbo Jets",
+  "kinetic_text:",
+  "city3d:Wind Force",
+  "kinetic_text:",
+  "bars3d:Without Damper/With Damper",
+  "orbit:Dampers/Seismic/Physics/ENGINEERING SECRETS"
  ],
- "gfx_bg": "stars"
+ "gfx_bg": "grid"
 }
