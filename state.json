@@ -195,14 +195,20 @@
    "id": "Ftm2E7EeazY",
    "at": "2026-12-09T17:04:00Z",
    "theme": "engineering"
+  },
+  {
+   "topic": "Human Blood Vessel Length",
+   "title": "human body facts animation: The 60,000-Mile Highway",
+   "id": "qCLL2evLknU",
+   "at": "2026-12-10T17:03:00Z",
+   "theme": "body"
   }
  ],
  "scheduled": [
-  "2026-12-05T14:59:00Z",
-  "2026-12-06T14:59:00Z",
   "2026-12-07T17:00:00Z",
   "2026-12-08T17:01:00Z",
-  "2026-12-09T17:04:00Z"
+  "2026-12-09T17:04:00Z",
+  "2026-12-10T17:03:00Z"
  ],
  "log": [
   {
@@ -344,6 +350,11 @@
    "t": "2026-12-07T13:11:30Z",
    "id": "Ftm2E7EeazY",
    "title": "How skyscrapers survive earthquakes with a giant ball"
+  },
+  {
+   "t": "2026-12-08T18:23:54Z",
+   "id": "qCLL2evLknU",
+   "title": "human body facts animation: The 60,000-Mile Highway"
   }
  ],
  "gfx_hist": [
@@ -430,7 +441,17 @@
   "city3d:Wind Force",
   "kinetic_text:",
   "bars3d:Without Damper/With Damper",
-  "orbit:Dampers/Seismic/Physics/ENGINEERING SECRETS"
+  "orbit:Dampers/Seismic/Physics/ENGINEERING SECRETS",
+  "kinetic_text:",
+  "city3d:Blood vessels",
+  "globe:EQUATORIAL LENGTH",
+  "big_number:miles long",
+  "planets3d:Earth/Circuits",
+  "tower3d:Human Body",
+  "sea3d:Capillaries",
+  "bars3d:Daily Flow",
+  "orbit:Circulation/VASCULAR HIGHWAY",
+  "kinetic_text:"
  ],
- "gfx_bg": "grid"
+ "gfx_bg": "stars"
 }
