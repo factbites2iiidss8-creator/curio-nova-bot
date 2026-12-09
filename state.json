@@ -202,13 +202,20 @@
    "id": "qCLL2evLknU",
    "at": "2026-12-10T17:03:00Z",
    "theme": "body"
+  },
+  {
+   "topic": "Red blood cells made every second",
+   "title": "Your Body Makes Millions of Cells Every Second",
+   "id": "Lh4ymHIDNs4",
+   "at": "2026-12-11T17:05:00Z",
+   "theme": "industry"
   }
  ],
  "scheduled": [
-  "2026-12-07T17:00:00Z",
   "2026-12-08T17:01:00Z",
   "2026-12-09T17:04:00Z",
-  "2026-12-10T17:03:00Z"
+  "2026-12-10T17:03:00Z",
+  "2026-12-11T17:05:00Z"
  ],
  "log": [
   {
@@ -355,6 +362,11 @@
    "t": "2026-12-08T18:23:54Z",
    "id": "qCLL2evLknU",
    "title": "human body facts animation: The 60,000-Mile Highway"
+  },
+  {
+   "t": "2026-12-09T20:55:16Z",
+   "id": "Lh4ymHIDNs4",
+   "title": "Your Body Makes Millions of Cells Every Second"
   }
  ],
  "gfx_hist": [
@@ -451,7 +463,14 @@
   "sea3d:Capillaries",
   "bars3d:Daily Flow",
   "orbit:Circulation/VASCULAR HIGHWAY",
-  "kinetic_text:"
+  "kinetic_text:",
+  "kinetic_text:",
+  "bars3d:Red Cells/Platelets/White Cells",
+  "city3d:2 Million per second",
+  "orbit:Day 1/Day 60/Day 120/120-DAY LIFESPAN",
+  "globe:OXYGEN HIGHWAY",
+  "sea3d:Plasma/Red Cells",
+  "big_number:real body science"
  ],
- "gfx_bg": "stars"
+ "gfx_bg": "dots"
 }
