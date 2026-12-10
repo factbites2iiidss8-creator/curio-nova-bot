@@ -209,13 +209,21 @@
    "id": "Lh4ymHIDNs4",
    "at": "2026-12-11T17:05:00Z",
    "theme": "industry"
+  },
+  {
+   "topic": "US geography map surprise",
+   "title": "strange facts about the world: US map secret",
+   "id": "lmvRt_5GB3U",
+   "at": "2026-12-12T15:04:00Z",
+   "theme": "fantasy"
   }
  ],
  "scheduled": [
   "2026-12-08T17:01:00Z",
   "2026-12-09T17:04:00Z",
   "2026-12-10T17:03:00Z",
-  "2026-12-11T17:05:00Z"
+  "2026-12-11T17:05:00Z",
+  "2026-12-12T15:04:00Z"
  ],
  "log": [
   {
@@ -367,6 +375,11 @@
    "t": "2026-12-09T20:55:16Z",
    "id": "Lh4ymHIDNs4",
    "title": "Your Body Makes Millions of Cells Every Second"
+  },
+  {
+   "t": "2026-12-10T09:28:56Z",
+   "id": "lmvRt_5GB3U",
+   "title": "strange facts about the world: US map secret"
   }
  ],
  "gfx_hist": [
@@ -470,7 +483,17 @@
   "orbit:Day 1/Day 60/Day 120/120-DAY LIFESPAN",
   "globe:OXYGEN HIGHWAY",
   "sea3d:Plasma/Red Cells",
-  "big_number:real body science"
+  "big_number:real body science",
+  "globe:AFRICA PROXIMITY",
+  "bars3d:Florida/Georgia/N. Carolina",
+  "kinetic_text:",
+  "map_compare:Florida/Cuba",
+  "globe:EASTERNMOST POINT",
+  "big_number:miles closer",
+  "city3d:5 state borders",
+  "bars3d:Maine to Africa/Florida to Africa",
+  "planets3d:Earth",
+  "map_compare:Maine/Florida"
  ],
- "gfx_bg": "dots"
+ "gfx_bg": "rays"
 }
