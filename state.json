@@ -223,13 +223,21 @@
    "id": "NdYv_EAQjd4",
    "at": "2026-12-13T14:58:00Z",
    "theme": "space"
+  },
+  {
+   "topic": "Humanity Condensed Atomic Scale",
+   "title": "mind blowing facts: All 8 Billion Humans in One Cube",
+   "id": "AMNt0CHB4Gc",
+   "at": "2026-12-14T16:56:00Z",
+   "theme": "fantasy"
   }
  ],
  "scheduled": [
   "2026-12-10T17:03:00Z",
   "2026-12-11T17:05:00Z",
   "2026-12-12T15:04:00Z",
-  "2026-12-13T14:58:00Z"
+  "2026-12-13T14:58:00Z",
+  "2026-12-14T16:56:00Z"
  ],
  "log": [
   {
@@ -391,6 +399,11 @@
    "t": "2026-12-11T23:27:03Z",
    "id": "NdYv_EAQjd4",
    "title": "Space Facts: You Could Fly on This Moon"
+  },
+  {
+   "t": "2026-12-12T14:50:43Z",
+   "id": "AMNt0CHB4Gc",
+   "title": "mind blowing facts: All 8 Billion Humans in One Cube"
   }
  ],
  "gfx_hist": [
@@ -514,7 +527,17 @@
   "titan_human_flight:",
   "bars3d:Earth Coldest/Titan Surface",
   "planets3d:Titan/Saturn",
-  "big_number:of Earth's gravity"
+  "big_number:of Earth's gravity",
+  "kinetic_text:",
+  "globe:8 BILLION HUMANS",
+  "city3d:1 cm³ sugar cube",
+  "kinetic_text:",
+  "bars3d:Empty Space/Matter",
+  "atom_stadium_analogy:",
+  "sea3d:Condensed Humans",
+  "planets3d:Earth/Sugar Cube",
+  "big_number:pounds",
+  "orbit:Electron 1/Electron 2/ATOMIC STRUCTURE"
  ],
- "gfx_bg": "stars"
+ "gfx_bg": "grid"
 }
