@@ -237,13 +237,21 @@
    "id": "q6LSvOt42pw",
    "at": "2026-12-15T16:55:00Z",
    "theme": "space"
+  },
+  {
+   "topic": "Red blood cells made every second",
+   "title": "Your Body Makes Millions of Cells Every Second",
+   "id": "v1jKSwpXCE4",
+   "at": "2026-12-16T16:58:00Z",
+   "theme": "engineering"
   }
  ],
  "scheduled": [
   "2026-12-12T15:04:00Z",
   "2026-12-13T14:58:00Z",
   "2026-12-14T16:56:00Z",
-  "2026-12-15T16:55:00Z"
+  "2026-12-15T16:55:00Z",
+  "2026-12-16T16:58:00Z"
  ],
  "log": [
   {
@@ -415,6 +423,11 @@
    "t": "2026-12-13T21:26:19Z",
    "id": "q6LSvOt42pw",
    "title": "Your Body Makes Millions of Cells Every Second"
+  },
+  {
+   "t": "2026-12-14T14:31:18Z",
+   "id": "v1jKSwpXCE4",
+   "title": "Your Body Makes Millions of Cells Every Second"
   }
  ],
  "gfx_hist": [
@@ -555,7 +568,14 @@
   "orbit:Mercury/Red Blood Cell/Earth/120-DAY LIFESPAN",
   "globe:100,000 KM NETWORK",
   "city3d:0 cells remaining",
+  "kinetic_text:",
+  "kinetic_text:",
+  "city3d:Bone marrow factory",
+  "big_number:red blood cells",
+  "orbit:Lifespan/CELLULAR LIFESPAN",
+  "globe:OXYGEN DELIVERY",
+  "bars3d:Current Blood/Without Replacements",
   "kinetic_text:"
  ],
- "gfx_bg": "stars"
+ "gfx_bg": "blueprint"
 }
