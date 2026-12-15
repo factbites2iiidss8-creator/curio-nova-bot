@@ -244,14 +244,21 @@
    "id": "v1jKSwpXCE4",
    "at": "2026-12-16T16:58:00Z",
    "theme": "engineering"
+  },
+  {
+   "topic": "Red blood cells made every second",
+   "title": "Your Body Makes Millions of Cells Every Second",
+   "id": "kIkvP3WXGKI",
+   "at": "2026-12-17T16:57:00Z",
+   "theme": "body"
   }
  ],
  "scheduled": [
-  "2026-12-12T15:04:00Z",
   "2026-12-13T14:58:00Z",
   "2026-12-14T16:56:00Z",
   "2026-12-15T16:55:00Z",
-  "2026-12-16T16:58:00Z"
+  "2026-12-16T16:58:00Z",
+  "2026-12-17T16:57:00Z"
  ],
  "log": [
   {
@@ -428,11 +435,14 @@
    "t": "2026-12-14T14:31:18Z",
    "id": "v1jKSwpXCE4",
    "title": "Your Body Makes Millions of Cells Every Second"
+  },
+  {
+   "t": "2026-12-15T12:23:19Z",
+   "id": "kIkvP3WXGKI",
+   "title": "Your Body Makes Millions of Cells Every Second"
   }
  ],
  "gfx_hist": [
-  "kinetic_text:",
-  "flow:STEP BY STEP",
   "kinetic_text:",
   "kinetic_text:",
   "kinetic_text:",
@@ -575,7 +585,14 @@
   "orbit:Lifespan/CELLULAR LIFESPAN",
   "globe:OXYGEN DELIVERY",
   "bars3d:Current Blood/Without Replacements",
+  "kinetic_text:",
+  "city3d:37 trillion cells",
+  "flow:STEP BY STEP",
+  "tower3d:1-Sec Cell Production",
+  "bars3d:Neutrophil/Skin Cell/Red Blood Cell",
+  "sea3d:Red Cell/Oxygen Gas",
+  "planets3d:Daily Loss/Total Supply",
   "kinetic_text:"
  ],
- "gfx_bg": "blueprint"
+ "gfx_bg": "rays"
 }
