@@ -251,14 +251,20 @@
    "id": "kIkvP3WXGKI",
    "at": "2026-12-17T16:57:00Z",
    "theme": "body"
+  },
+  {
+   "topic": "Red blood cells made every second",
+   "title": "Your Body Makes Millions of Cells Every Second",
+   "id": "LcW8Z3YYdqo",
+   "at": "2026-12-18T16:56:00Z",
+   "theme": "industry"
   }
  ],
  "scheduled": [
-  "2026-12-13T14:58:00Z",
-  "2026-12-14T16:56:00Z",
   "2026-12-15T16:55:00Z",
   "2026-12-16T16:58:00Z",
-  "2026-12-17T16:57:00Z"
+  "2026-12-17T16:57:00Z",
+  "2026-12-18T16:56:00Z"
  ],
  "log": [
   {
@@ -440,16 +446,14 @@
    "t": "2026-12-15T12:23:19Z",
    "id": "kIkvP3WXGKI",
    "title": "Your Body Makes Millions of Cells Every Second"
+  },
+  {
+   "t": "2026-12-16T17:12:46Z",
+   "id": "LcW8Z3YYdqo",
+   "title": "Your Body Makes Millions of Cells Every Second"
   }
  ],
  "gfx_hist": [
-  "kinetic_text:",
-  "kinetic_text:",
-  "kinetic_text:",
-  "flow:STEP BY STEP",
-  "kinetic_text:",
-  "kinetic_text:",
-  "kinetic_text:",
   "kinetic_text:",
   "kinetic_text:",
   "kinetic_text:",
@@ -592,7 +596,14 @@
   "bars3d:Neutrophil/Skin Cell/Red Blood Cell",
   "sea3d:Red Cell/Oxygen Gas",
   "planets3d:Daily Loss/Total Supply",
+  "kinetic_text:",
+  "city3d:Millions built now",
+  "bone_marrow_erythropoiesis:",
+  "globe:2 MILLION / SECOND",
+  "bars3d:Gut Lining/Platelets/Skin Cells",
+  "city3d:Oxygen to all tissues",
+  "bars3d:Day 0/Day 30/Day 60",
   "kinetic_text:"
  ],
- "gfx_bg": "rays"
+ "gfx_bg": "waves"
 }
