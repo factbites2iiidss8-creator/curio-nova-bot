@@ -258,13 +258,21 @@
    "id": "LcW8Z3YYdqo",
    "at": "2026-12-18T16:56:00Z",
    "theme": "industry"
+  },
+  {
+   "topic": "Brazil vs Contiguous United States True Size",
+   "title": "Strange Facts About the World: True Size of Brazil",
+   "id": "jiGyFn7rSR8",
+   "at": "2026-12-19T14:59:00Z",
+   "theme": "fantasy"
   }
  ],
  "scheduled": [
   "2026-12-15T16:55:00Z",
   "2026-12-16T16:58:00Z",
   "2026-12-17T16:57:00Z",
-  "2026-12-18T16:56:00Z"
+  "2026-12-18T16:56:00Z",
+  "2026-12-19T14:59:00Z"
  ],
  "log": [
   {
@@ -451,19 +459,14 @@
    "t": "2026-12-16T17:12:46Z",
    "id": "LcW8Z3YYdqo",
    "title": "Your Body Makes Millions of Cells Every Second"
+  },
+  {
+   "t": "2026-12-17T13:15:40Z",
+   "id": "jiGyFn7rSR8",
+   "title": "Strange Facts About the World: True Size of Brazil"
   }
  ],
  "gfx_hist": [
-  "kinetic_text:",
-  "kinetic_text:",
-  "kinetic_text:",
-  "kinetic_text:",
-  "flow:STEP BY STEP",
-  "kinetic_text:",
-  "city3d:37 trillion human cells",
-  "flow:STEP BY STEP",
-  "big_number:cells created",
-  "bars3d:Skin Cells/Red Blood Cells/Liver Cells",
   "globe:BLOOD VESSEL NETWORK",
   "city3d:Depletion without marrow",
   "kinetic_text:",
@@ -603,7 +606,17 @@
   "bars3d:Gut Lining/Platelets/Skin Cells",
   "city3d:Oxygen to all tissues",
   "bars3d:Day 0/Day 30/Day 60",
+  "kinetic_text:",
+  "map_compare:Brazil/United States",
+  "globe:COAST TO COAST",
+  "bars3d:Brazil/US Lower 48",
+  "map_compare:Texas/Brazil",
+  "big_number:sq miles",
+  "city3d:48 states total 3.1M sq mi",
+  "leftover_land_margin:",
+  "globe:NORTH TIP TO CANADA",
+  "bars3d:To S. Border/To Canada",
   "kinetic_text:"
  ],
- "gfx_bg": "waves"
+ "gfx_bg": "stars"
 }
