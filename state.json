@@ -265,14 +265,21 @@
    "id": "jiGyFn7rSR8",
    "at": "2026-12-19T14:59:00Z",
    "theme": "fantasy"
+  },
+  {
+   "topic": "Jupiter Sun Barycenter",
+   "title": "Planet Facts Shorts: Jupiter Does Not Orbit the Sun",
+   "id": "gud4kw7M-iM",
+   "at": "2026-12-20T15:03:00Z",
+   "theme": "space"
   }
  ],
  "scheduled": [
-  "2026-12-15T16:55:00Z",
   "2026-12-16T16:58:00Z",
   "2026-12-17T16:57:00Z",
   "2026-12-18T16:56:00Z",
-  "2026-12-19T14:59:00Z"
+  "2026-12-19T14:59:00Z",
+  "2026-12-20T15:03:00Z"
  ],
  "log": [
   {
@@ -464,19 +471,14 @@
    "t": "2026-12-17T13:15:40Z",
    "id": "jiGyFn7rSR8",
    "title": "Strange Facts About the World: True Size of Brazil"
+  },
+  {
+   "t": "2026-12-18T09:36:44Z",
+   "id": "gud4kw7M-iM",
+   "title": "Planet Facts Shorts: Jupiter Does Not Orbit the Sun"
   }
  ],
  "gfx_hist": [
-  "globe:BLOOD VESSEL NETWORK",
-  "city3d:Depletion without marrow",
-  "kinetic_text:",
-  "kinetic_text:",
-  "city3d:Red blood cells",
-  "big_number:",
-  "kinetic_text:",
-  "globe:",
-  "flow:STEP BY STEP",
-  "tower3d:",
   "kinetic_text:",
   "city3d:Bone Marrow Factory",
   "big_number:cells per second",
@@ -616,7 +618,17 @@
   "leftover_land_margin:",
   "globe:NORTH TIP TO CANADA",
   "bars3d:To S. Border/To Canada",
-  "kinetic_text:"
+  "kinetic_text:",
+  "kinetic_text:",
+  "orbit:Body 1/Body 2/TWO-BODY DANCE",
+  "barycenter_potential_well:SOLAR BARYCENTER",
+  "orbit:Sun Wobble/Earth/EARTH-SUN SYSTEM",
+  "bars3d:Jupiter/All Others",
+  "planets3d:Sun/Jupiter",
+  "big_number:miles above Sun surface",
+  "globe:GAP SPANNED BY EARTHS",
+  "sea3d:Sun Model/Jupiter Model",
+  "city3d:Follow Fact Bites"
  ],
- "gfx_bg": "stars"
+ "gfx_bg": "dots"
 }
