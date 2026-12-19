@@ -272,14 +272,21 @@
    "id": "gud4kw7M-iM",
    "at": "2026-12-20T15:03:00Z",
    "theme": "space"
+  },
+  {
+   "topic": "Red blood cells made every second",
+   "title": "Your Body Makes Millions of Cells Every Second",
+   "id": "8kkUNSBfXJc",
+   "at": "2026-12-21T17:04:00Z",
+   "theme": "fantasy"
   }
  ],
  "scheduled": [
-  "2026-12-16T16:58:00Z",
   "2026-12-17T16:57:00Z",
   "2026-12-18T16:56:00Z",
   "2026-12-19T14:59:00Z",
-  "2026-12-20T15:03:00Z"
+  "2026-12-20T15:03:00Z",
+  "2026-12-21T17:04:00Z"
  ],
  "log": [
   {
@@ -476,16 +483,14 @@
    "t": "2026-12-18T09:36:44Z",
    "id": "gud4kw7M-iM",
    "title": "Planet Facts Shorts: Jupiter Does Not Orbit the Sun"
+  },
+  {
+   "t": "2026-12-19T12:11:49Z",
+   "id": "8kkUNSBfXJc",
+   "title": "Your Body Makes Millions of Cells Every Second"
   }
  ],
  "gfx_hist": [
-  "kinetic_text:",
-  "city3d:Bone Marrow Factory",
-  "big_number:cells per second",
-  "bars3d:Red Blood Cells/Skin Cells/Stomach Lining",
-  "globe:BODY OXYGEN CIRCUIT",
-  "sea3d:Blood Cells",
-  "kinetic_text:",
   "kinetic_text:",
   "tower3d:Bone Marrow",
   "big_number:cells per second",
@@ -628,7 +633,14 @@
   "big_number:miles above Sun surface",
   "globe:GAP SPANNED BY EARTHS",
   "sea3d:Sun Model/Jupiter Model",
-  "city3d:Follow Fact Bites"
+  "city3d:Follow Fact Bites",
+  "city3d:3.8 million cells/sec",
+  "bars3d:Red Cells/Platelets/White Cells",
+  "big_number:red blood cells",
+  "orbit:Cell Life/Earth Year/120-DAY CELL LIFESPAN",
+  "globe:VESSEL NETWORK",
+  "planets3d:Earth/Stacked Cells",
+  "kinetic_text:"
  ],
- "gfx_bg": "dots"
+ "gfx_bg": "blueprint"
 }
