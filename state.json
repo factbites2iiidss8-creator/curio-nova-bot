@@ -279,14 +279,21 @@
    "id": "8kkUNSBfXJc",
    "at": "2026-12-21T17:04:00Z",
    "theme": "fantasy"
+  },
+  {
+   "topic": "Red blood cells made every second",
+   "title": "Your Body Makes Millions of Cells Every Second",
+   "id": "JKdTFOn8tFg",
+   "at": "2026-12-22T16:57:00Z",
+   "theme": "space"
   }
  ],
  "scheduled": [
-  "2026-12-17T16:57:00Z",
   "2026-12-18T16:56:00Z",
   "2026-12-19T14:59:00Z",
   "2026-12-20T15:03:00Z",
-  "2026-12-21T17:04:00Z"
+  "2026-12-21T17:04:00Z",
+  "2026-12-22T16:57:00Z"
  ],
  "log": [
   {
@@ -488,16 +495,14 @@
    "t": "2026-12-19T12:11:49Z",
    "id": "8kkUNSBfXJc",
    "title": "Your Body Makes Millions of Cells Every Second"
+  },
+  {
+   "t": "2026-12-20T12:18:59Z",
+   "id": "JKdTFOn8tFg",
+   "title": "Your Body Makes Millions of Cells Every Second"
   }
  ],
  "gfx_hist": [
-  "kinetic_text:",
-  "tower3d:Bone Marrow",
-  "big_number:cells per second",
-  "bars3d:Red Blood Cell/Skin Cell/Stomach Cell",
-  "globe:BODY OXYGEN CIRCUIT",
-  "city3d:Blood Depletion",
-  "kinetic_text:",
   "kinetic_text:",
   "orbit:Moon/EARTH-MOON GAP",
   "planets3d:Earth/Moon",
@@ -640,7 +645,14 @@
   "orbit:Cell Life/Earth Year/120-DAY CELL LIFESPAN",
   "globe:VESSEL NETWORK",
   "planets3d:Earth/Stacked Cells",
-  "kinetic_text:"
+  "kinetic_text:",
+  "kinetic_text:",
+  "bone_marrow_rbc_cutaway:",
+  "tower3d:1-Sec Cell Stack",
+  "big_number:days",
+  "globe:CIRCULATORY SYSTEM",
+  "sea3d:Whole Blood/Plasma",
+  "city3d:Follow for facts"
  ],
- "gfx_bg": "blueprint"
+ "gfx_bg": "grid"
 }
