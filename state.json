@@ -293,13 +293,20 @@
    "id": "SPwpnc0_lgM",
    "at": "2026-12-23T16:59:00Z",
    "theme": "engineering"
+  },
+  {
+   "topic": "Red blood cells made every second",
+   "title": "Your Body Makes Millions of Cells Every Second",
+   "id": "gv8ZXIMvHsI",
+   "at": "2026-12-24T17:04:00Z",
+   "theme": "body"
   }
  ],
  "scheduled": [
-  "2026-12-20T15:03:00Z",
   "2026-12-21T17:04:00Z",
   "2026-12-22T16:57:00Z",
-  "2026-12-23T16:59:00Z"
+  "2026-12-23T16:59:00Z",
+  "2026-12-24T17:04:00Z"
  ],
  "log": [
   {
@@ -511,16 +518,14 @@
    "t": "2026-12-21T15:01:06Z",
    "id": "SPwpnc0_lgM",
    "title": "Your Body Makes Millions of Cells Every Second"
+  },
+  {
+   "t": "2026-12-22T17:20:07Z",
+   "id": "gv8ZXIMvHsI",
+   "title": "Your Body Makes Millions of Cells Every Second"
   }
  ],
  "gfx_hist": [
-  "sea3d:Saturn/Earth",
-  "big_number:miles combined",
-  "planets3d:Earth",
-  "globe:71% WATER COVERAGE",
-  "planetary_water_drain:",
-  "bars3d:Oceans/Ice Sheets/Groundwater",
-  "big_number:across",
   "map_compare:Texas/California",
   "planets3d:Dry Earth/All Water",
   "tower3d:Mariana Trench",
@@ -663,7 +668,14 @@
   "kinetic_text:",
   "kinetic_text:",
   "flow:STEP BY STEP",
+  "kinetic_text:",
+  "city3d:Millions of cells",
+  "flow:STEP BY STEP",
+  "big_number:red blood cells",
+  "orbit:Mercury/Red Cell/Earth/120-DAY LIFESPAN",
+  "globe:OXYGEN NETWORK",
+  "sea3d:Red Blood Cells/Plasma",
   "kinetic_text:"
  ],
- "gfx_bg": "blueprint"
+ "gfx_bg": "rays"
 }
