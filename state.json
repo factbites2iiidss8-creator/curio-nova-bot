@@ -300,13 +300,21 @@
    "id": "gv8ZXIMvHsI",
    "at": "2026-12-24T17:04:00Z",
    "theme": "body"
+  },
+  {
+   "topic": "Red blood cells made every second",
+   "title": "Your Body Makes Millions of Cells Every Second",
+   "id": "tVY3rW3iFwE",
+   "at": "2026-12-25T17:03:00Z",
+   "theme": "industry"
   }
  ],
  "scheduled": [
   "2026-12-21T17:04:00Z",
   "2026-12-22T16:57:00Z",
   "2026-12-23T16:59:00Z",
-  "2026-12-24T17:04:00Z"
+  "2026-12-24T17:04:00Z",
+  "2026-12-25T17:03:00Z"
  ],
  "log": [
   {
@@ -523,16 +531,14 @@
    "t": "2026-12-22T17:20:07Z",
    "id": "gv8ZXIMvHsI",
    "title": "Your Body Makes Millions of Cells Every Second"
+  },
+  {
+   "t": "2026-12-23T13:47:37Z",
+   "id": "tVY3rW3iFwE",
+   "title": "Your Body Makes Millions of Cells Every Second"
   }
  ],
  "gfx_hist": [
-  "map_compare:Texas/California",
-  "planets3d:Dry Earth/All Water",
-  "tower3d:Mariana Trench",
-  "globe:THIN ROCK FILM",
-  "orbit:Mercury/Venus/Earth/FACT BITES",
-  "kinetic_text:",
-  "planets3d:Earth/Venus/Mars",
   "bars3d:Venus (Min)/Mars (Min)/Mercury (Min)",
   "big_number:of the time",
   "orbit:Mercury/Venus/Earth/SOLAR SYSTEM ORBITS",
@@ -675,7 +681,14 @@
   "orbit:Mercury/Red Cell/Earth/120-DAY LIFESPAN",
   "globe:OXYGEN NETWORK",
   "sea3d:Red Blood Cells/Plasma",
+  "kinetic_text:",
+  "kinetic_text:",
+  "city3d:Bone Marrow Factory",
+  "big_number:cells per second",
+  "orbit:Birth/120 Days/LIFESPAN CYCLE",
+  "globe:OXYGEN DELIVERY",
+  "bars3d:With Replacements/Without Replacements",
   "kinetic_text:"
  ],
- "gfx_bg": "rays"
+ "gfx_bg": "dots"
 }
