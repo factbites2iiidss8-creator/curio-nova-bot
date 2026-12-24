@@ -307,14 +307,21 @@
    "id": "tVY3rW3iFwE",
    "at": "2026-12-25T17:03:00Z",
    "theme": "industry"
+  },
+  {
+   "topic": "Red blood cells made every second",
+   "title": "Your Body Makes Millions of Cells Every Second",
+   "id": "Wm09xxNLVoU",
+   "at": "2026-12-26T14:56:00Z",
+   "theme": "fantasy"
   }
  ],
  "scheduled": [
-  "2026-12-21T17:04:00Z",
   "2026-12-22T16:57:00Z",
   "2026-12-23T16:59:00Z",
   "2026-12-24T17:04:00Z",
-  "2026-12-25T17:03:00Z"
+  "2026-12-25T17:03:00Z",
+  "2026-12-26T14:56:00Z"
  ],
  "log": [
   {
@@ -536,16 +543,14 @@
    "t": "2026-12-23T13:47:37Z",
    "id": "tVY3rW3iFwE",
    "title": "Your Body Makes Millions of Cells Every Second"
+  },
+  {
+   "t": "2026-12-24T10:29:52Z",
+   "id": "Wm09xxNLVoU",
+   "title": "Your Body Makes Millions of Cells Every Second"
   }
  ],
  "gfx_hist": [
-  "bars3d:Venus (Min)/Mars (Min)/Mercury (Min)",
-  "big_number:of the time",
-  "orbit:Mercury/Venus/Earth/SOLAR SYSTEM ORBITS",
-  "orbital_geometry_mercury:",
-  "planets3d:Sun/Venus (Opposite Side)",
-  "orbit:Mercury/TIGHT INNER CIRCLE",
-  "globe:EARTH PERSPECTIVE",
   "kinetic_text:",
   "bars3d:Mercury/Venus/Mars",
   "kinetic_text:",
@@ -688,7 +693,14 @@
   "orbit:Birth/120 Days/LIFESPAN CYCLE",
   "globe:OXYGEN DELIVERY",
   "bars3d:With Replacements/Without Replacements",
+  "kinetic_text:",
+  "city3d:Active cell factory",
+  "bars3d:Red Blood Cells/Platelets/White Cells",
+  "tower3d:2M Cells Stack",
+  "globe:120-DAY CIRCULATION",
+  "map_compare:California/Japan",
+  "sea3d:Red Cells/Plasma",
   "kinetic_text:"
  ],
- "gfx_bg": "dots"
+ "gfx_bg": "waves"
 }
