@@ -314,14 +314,21 @@
    "id": "Wm09xxNLVoU",
    "at": "2026-12-26T14:56:00Z",
    "theme": "fantasy"
+  },
+  {
+   "topic": "Distance to Outer Space",
+   "title": "space facts: You Are One Hour From Outer Space",
+   "id": "_2wEuEYuCfE",
+   "at": "2026-12-27T14:58:00Z",
+   "theme": "space"
   }
  ],
  "scheduled": [
-  "2026-12-22T16:57:00Z",
   "2026-12-23T16:59:00Z",
   "2026-12-24T17:04:00Z",
   "2026-12-25T17:03:00Z",
-  "2026-12-26T14:56:00Z"
+  "2026-12-26T14:56:00Z",
+  "2026-12-27T14:58:00Z"
  ],
  "log": [
   {
@@ -548,19 +555,14 @@
    "t": "2026-12-24T10:29:52Z",
    "id": "Wm09xxNLVoU",
    "title": "Your Body Makes Millions of Cells Every Second"
+  },
+  {
+   "t": "2026-12-25T10:20:16Z",
+   "id": "_2wEuEYuCfE",
+   "title": "space facts: You Are One Hour From Outer Space"
   }
  ],
  "gfx_hist": [
-  "kinetic_text:",
-  "bars3d:Mercury/Venus/Mars",
-  "kinetic_text:",
-  "city3d:Taipei 101",
-  "globe:EARTHQUAKE ZONES",
-  "tower3d:Taipei 101",
-  "big_number:pounds of steel",
-  "bars3d:Damper Sphere/4x Jumbo Jets",
-  "kinetic_text:",
-  "city3d:Wind Force",
   "kinetic_text:",
   "bars3d:Without Damper/With Damper",
   "orbit:Dampers/Seismic/Physics/ENGINEERING SECRETS",
@@ -700,7 +702,17 @@
   "globe:120-DAY CIRCULATION",
   "map_compare:California/Japan",
   "sea3d:Red Cells/Plasma",
-  "kinetic_text:"
+  "kinetic_text:",
+  "kinetic_text:",
+  "big_number:miles high",
+  "city3d:60 mph vertical drive",
+  "globe:VERTICAL DISTANCE",
+  "map_compare:Connecticut/Rhode Island",
+  "planets3d:Earth",
+  "orbit:ISS (17,500 mph)/ORBITAL SPEED",
+  "sea3d:Unpowered Craft",
+  "tower3d:Burj Khalifa",
+  "globe:YOU ARE HERE"
  ],
- "gfx_bg": "waves"
+ "gfx_bg": "blueprint"
 }
