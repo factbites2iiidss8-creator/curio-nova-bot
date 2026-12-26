@@ -321,14 +321,20 @@
    "id": "_2wEuEYuCfE",
    "at": "2026-12-27T14:58:00Z",
    "theme": "space"
+  },
+  {
+   "topic": "Cumulus Cloud Weight Scale",
+   "title": "strange facts about the world: cloud weight",
+   "id": "KlwFIolkBb4",
+   "at": "2026-12-28T17:05:00Z",
+   "theme": "fantasy"
   }
  ],
  "scheduled": [
-  "2026-12-23T16:59:00Z",
-  "2026-12-24T17:04:00Z",
   "2026-12-25T17:03:00Z",
   "2026-12-26T14:56:00Z",
-  "2026-12-27T14:58:00Z"
+  "2026-12-27T14:58:00Z",
+  "2026-12-28T17:05:00Z"
  ],
  "log": [
   {
@@ -560,19 +566,14 @@
    "t": "2026-12-25T10:20:16Z",
    "id": "_2wEuEYuCfE",
    "title": "space facts: You Are One Hour From Outer Space"
+  },
+  {
+   "t": "2026-12-26T17:47:00Z",
+   "id": "KlwFIolkBb4",
+   "title": "strange facts about the world: cloud weight"
   }
  ],
  "gfx_hist": [
-  "kinetic_text:",
-  "bars3d:Without Damper/With Damper",
-  "orbit:Dampers/Seismic/Physics/ENGINEERING SECRETS",
-  "kinetic_text:",
-  "city3d:Blood vessels",
-  "globe:EQUATORIAL LENGTH",
-  "big_number:miles long",
-  "planets3d:Earth/Circuits",
-  "tower3d:Human Body",
-  "sea3d:Capillaries",
   "bars3d:Daily Flow",
   "orbit:Circulation/VASCULAR HIGHWAY",
   "kinetic_text:",
@@ -712,7 +713,17 @@
   "orbit:ISS (17,500 mph)/ORBITAL SPEED",
   "sea3d:Unpowered Craft",
   "tower3d:Burj Khalifa",
-  "globe:YOU ARE HERE"
+  "globe:YOU ARE HERE",
+  "big_number:pounds of water",
+  "city3d:500,000 kg water mass",
+  "tower3d:100 Elephants Stacked",
+  "sea3d:Air Layer/Raindrop",
+  "globe:ATMOSPHERIC WATER PACKING",
+  "kinetic_text:",
+  "bars3d:Dust Grain/Cloud Droplet",
+  "city3d:Thermal updraft force",
+  "planets3d:Micro Droplet/Upward Air Draft",
+  "kinetic_text:"
  ],
- "gfx_bg": "blueprint"
+ "gfx_bg": "grid"
 }
