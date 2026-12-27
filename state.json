@@ -328,13 +328,21 @@
    "id": "KlwFIolkBb4",
    "at": "2026-12-28T17:05:00Z",
    "theme": "fantasy"
+  },
+  {
+   "topic": "Red blood cells made every second",
+   "title": "Your Body Makes Millions of Cells Every Second",
+   "id": "H3Y1XkfBsv4",
+   "at": "2026-12-29T17:05:00Z",
+   "theme": "space"
   }
  ],
  "scheduled": [
   "2026-12-25T17:03:00Z",
   "2026-12-26T14:56:00Z",
   "2026-12-27T14:58:00Z",
-  "2026-12-28T17:05:00Z"
+  "2026-12-28T17:05:00Z",
+  "2026-12-29T17:05:00Z"
  ],
  "log": [
   {
@@ -571,16 +579,14 @@
    "t": "2026-12-26T17:47:00Z",
    "id": "KlwFIolkBb4",
    "title": "strange facts about the world: cloud weight"
+  },
+  {
+   "t": "2026-12-27T13:37:08Z",
+   "id": "H3Y1XkfBsv4",
+   "title": "Your Body Makes Millions of Cells Every Second"
   }
  ],
  "gfx_hist": [
-  "bars3d:Daily Flow",
-  "orbit:Circulation/VASCULAR HIGHWAY",
-  "kinetic_text:",
-  "kinetic_text:",
-  "bars3d:Red Cells/Platelets/White Cells",
-  "city3d:2 Million per second",
-  "orbit:Day 1/Day 60/Day 120/120-DAY LIFESPAN",
   "globe:OXYGEN HIGHWAY",
   "sea3d:Plasma/Red Cells",
   "big_number:real body science",
@@ -723,7 +729,14 @@
   "bars3d:Dust Grain/Cloud Droplet",
   "city3d:Thermal updraft force",
   "planets3d:Micro Droplet/Upward Air Draft",
+  "kinetic_text:",
+  "kinetic_text:",
+  "city3d:Bone Marrow Factory",
+  "big_number:",
+  "kinetic_text:",
+  "globe:",
+  "flow:STEP BY STEP",
   "kinetic_text:"
  ],
- "gfx_bg": "grid"
+ "gfx_bg": "stars"
 }
