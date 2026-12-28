@@ -335,14 +335,21 @@
    "id": "H3Y1XkfBsv4",
    "at": "2026-12-29T17:05:00Z",
    "theme": "space"
+  },
+  {
+   "topic": "Offshore Wind Turbine Power",
+   "title": "engineering facts explained: 1 spin powers your home",
+   "id": "33ZVkZw4Xd4",
+   "at": "2026-12-30T17:02:00Z",
+   "theme": "engineering"
   }
  ],
  "scheduled": [
-  "2026-12-25T17:03:00Z",
   "2026-12-26T14:56:00Z",
   "2026-12-27T14:58:00Z",
   "2026-12-28T17:05:00Z",
-  "2026-12-29T17:05:00Z"
+  "2026-12-29T17:05:00Z",
+  "2026-12-30T17:02:00Z"
  ],
  "log": [
   {
@@ -584,21 +591,14 @@
    "t": "2026-12-27T13:37:08Z",
    "id": "H3Y1XkfBsv4",
    "title": "Your Body Makes Millions of Cells Every Second"
+  },
+  {
+   "t": "2026-12-28T11:38:34Z",
+   "id": "33ZVkZw4Xd4",
+   "title": "engineering facts explained: 1 spin powers your home"
   }
  ],
  "gfx_hist": [
-  "globe:OXYGEN HIGHWAY",
-  "sea3d:Plasma/Red Cells",
-  "big_number:real body science",
-  "globe:AFRICA PROXIMITY",
-  "bars3d:Florida/Georgia/N. Carolina",
-  "kinetic_text:",
-  "map_compare:Florida/Cuba",
-  "globe:EASTERNMOST POINT",
-  "big_number:miles closer",
-  "city3d:5 state borders",
-  "bars3d:Maine to Africa/Florida to Africa",
-  "planets3d:Earth",
   "map_compare:Maine/Florida",
   "kinetic_text:",
   "orbit:Titan/Rhea/Dione/SATURN SYSTEM",
@@ -736,7 +736,19 @@
   "kinetic_text:",
   "globe:",
   "flow:STEP BY STEP",
-  "kinetic_text:"
+  "kinetic_text:",
+  "big_number:rotation",
+  "tower3d:Haliade-X Turbine",
+  "kinetic_text:",
+  "bars3d:Rotor Sweep Area/Football Field",
+  "globe:NORTH SEA WIND FARMS",
+  "city3d:1 rotation every 10 sec",
+  "bars3d:1 Turbine Spin/Daily Home Use",
+  "city3d:2 days home power",
+  "globe:ANNUAL OUTPUT",
+  "map_compare:Denmark/Netherlands",
+  "kinetic_text:",
+  "tower3d:Offshore Wind Giant"
  ],
- "gfx_bg": "stars"
+ "gfx_bg": "dots"
 }
