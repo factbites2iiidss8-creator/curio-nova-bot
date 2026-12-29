@@ -342,14 +342,20 @@
    "id": "33ZVkZw4Xd4",
    "at": "2026-12-30T17:02:00Z",
    "theme": "engineering"
+  },
+  {
+   "topic": "Red blood cells made every second",
+   "title": "Your Body Makes Millions of Cells Every Second",
+   "id": "KO3X6MeQrug",
+   "at": "2026-12-31T16:56:00Z",
+   "theme": "body"
   }
  ],
  "scheduled": [
-  "2026-12-26T14:56:00Z",
-  "2026-12-27T14:58:00Z",
   "2026-12-28T17:05:00Z",
   "2026-12-29T17:05:00Z",
-  "2026-12-30T17:02:00Z"
+  "2026-12-30T17:02:00Z",
+  "2026-12-31T16:56:00Z"
  ],
  "log": [
   {
@@ -596,16 +602,14 @@
    "t": "2026-12-28T11:38:34Z",
    "id": "33ZVkZw4Xd4",
    "title": "engineering facts explained: 1 spin powers your home"
+  },
+  {
+   "t": "2026-12-29T17:14:49Z",
+   "id": "KO3X6MeQrug",
+   "title": "Your Body Makes Millions of Cells Every Second"
   }
  ],
  "gfx_hist": [
-  "map_compare:Maine/Florida",
-  "kinetic_text:",
-  "orbit:Titan/Rhea/Dione/SATURN SYSTEM",
-  "planets3d:Moon/Titan",
-  "bars3d:Earth Air/Titan Air",
-  "sea3d:Water Ice/Frozen Methane",
-  "tower3d:Earth Wingspan",
   "titan_human_flight:",
   "bars3d:Earth Coldest/Titan Surface",
   "planets3d:Titan/Saturn",
@@ -748,7 +752,14 @@
   "globe:ANNUAL OUTPUT",
   "map_compare:Denmark/Netherlands",
   "kinetic_text:",
-  "tower3d:Offshore Wind Giant"
+  "tower3d:Offshore Wind Giant",
+  "kinetic_text:",
+  "city3d:Bone Marrow Factory",
+  "big_number:",
+  "kinetic_text:",
+  "kinetic_text:",
+  "flow:STEP BY STEP",
+  "kinetic_text:"
  ],
- "gfx_bg": "dots"
+ "gfx_bg": "stars"
 }
