@@ -349,13 +349,21 @@
    "id": "KO3X6MeQrug",
    "at": "2026-12-31T16:56:00Z",
    "theme": "body"
+  },
+  {
+   "topic": "Red blood cells made every second",
+   "title": "Your Body Makes Millions of Cells Every Second",
+   "id": "25HOmdSfU84",
+   "at": "2027-01-01T17:05:00Z",
+   "theme": "industry"
   }
  ],
  "scheduled": [
   "2026-12-28T17:05:00Z",
   "2026-12-29T17:05:00Z",
   "2026-12-30T17:02:00Z",
-  "2026-12-31T16:56:00Z"
+  "2026-12-31T16:56:00Z",
+  "2027-01-01T17:05:00Z"
  ],
  "log": [
   {
@@ -607,16 +615,14 @@
    "t": "2026-12-29T17:14:49Z",
    "id": "KO3X6MeQrug",
    "title": "Your Body Makes Millions of Cells Every Second"
+  },
+  {
+   "t": "2026-12-30T14:30:59Z",
+   "id": "25HOmdSfU84",
+   "title": "Your Body Makes Millions of Cells Every Second"
   }
  ],
  "gfx_hist": [
-  "titan_human_flight:",
-  "bars3d:Earth Coldest/Titan Surface",
-  "planets3d:Titan/Saturn",
-  "big_number:of Earth's gravity",
-  "kinetic_text:",
-  "globe:8 BILLION HUMANS",
-  "city3d:1 cm³ sugar cube",
   "kinetic_text:",
   "bars3d:Empty Space/Matter",
   "atom_stadium_analogy:",
@@ -759,7 +765,14 @@
   "kinetic_text:",
   "kinetic_text:",
   "flow:STEP BY STEP",
+  "kinetic_text:",
+  "city3d:37 Trillion Body Cells",
+  "bars3d:Red Blood Cells/Platelets/White Cells",
+  "big_number:red blood cells",
+  "orbit:RBC Lifespan/1 Earth Year/LIFESPAN IN ORBIT",
+  "globe:100,000 KM VESSEL NETWORK",
+  "city3d:Supply Depleted",
   "kinetic_text:"
  ],
- "gfx_bg": "stars"
+ "gfx_bg": "blueprint"
 }
