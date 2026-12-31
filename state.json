@@ -356,14 +356,21 @@
    "id": "25HOmdSfU84",
    "at": "2027-01-01T17:05:00Z",
    "theme": "industry"
+  },
+  {
+   "topic": "Maine Africa Distance Map Paradox",
+   "title": "strange facts about the world: Africa Map Surprise",
+   "id": "LcPZsJO2GkI",
+   "at": "2027-01-02T15:05:00Z",
+   "theme": "fantasy"
   }
  ],
  "scheduled": [
-  "2026-12-28T17:05:00Z",
   "2026-12-29T17:05:00Z",
   "2026-12-30T17:02:00Z",
   "2026-12-31T16:56:00Z",
-  "2027-01-01T17:05:00Z"
+  "2027-01-01T17:05:00Z",
+  "2027-01-02T15:05:00Z"
  ],
  "log": [
   {
@@ -620,19 +627,14 @@
    "t": "2026-12-30T14:30:59Z",
    "id": "25HOmdSfU84",
    "title": "Your Body Makes Millions of Cells Every Second"
+  },
+  {
+   "t": "2026-12-31T14:31:30Z",
+   "id": "LcPZsJO2GkI",
+   "title": "strange facts about the world: Africa Map Surprise"
   }
  ],
  "gfx_hist": [
-  "kinetic_text:",
-  "bars3d:Empty Space/Matter",
-  "atom_stadium_analogy:",
-  "sea3d:Condensed Humans",
-  "planets3d:Earth/Sugar Cube",
-  "big_number:pounds",
-  "orbit:Electron 1/Electron 2/ATOMIC STRUCTURE",
-  "big_number:cells every second",
-  "bone_marrow_erythropoiesis:",
-  "bars3d:Red cells/Platelets/White cells",
   "orbit:Mercury/Red Blood Cell/Earth/120-DAY LIFESPAN",
   "globe:100,000 KM NETWORK",
   "city3d:0 cells remaining",
@@ -772,7 +774,17 @@
   "orbit:RBC Lifespan/1 Earth Year/LIFESPAN IN ORBIT",
   "globe:100,000 KM VESSEL NETWORK",
   "city3d:Supply Depleted",
+  "kinetic_text:",
+  "map_compare:Maine/Morocco",
+  "globe:FLORIDA FOCUS",
+  "kinetic_text:",
+  "globe:MAINE NORTHEAST",
+  "globe:EARTH CURVATURE",
+  "big_number:",
+  "bars3d:Maine/Florida",
+  "map_compare:morocco/maine/MOROCCO VS MAINE",
+  "flow:STEP BY STEP",
   "kinetic_text:"
  ],
- "gfx_bg": "blueprint"
+ "gfx_bg": "grid"
 }
