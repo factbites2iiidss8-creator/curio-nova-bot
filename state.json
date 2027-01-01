@@ -363,14 +363,20 @@
    "id": "LcPZsJO2GkI",
    "at": "2027-01-02T15:05:00Z",
    "theme": "fantasy"
+  },
+  {
+   "topic": "Orbital Free Fall and Gravity",
+   "title": "Space Facts Shorts: The Zero Gravity Illusion",
+   "id": "vSE6yw0qW8A",
+   "at": "2027-01-03T15:02:00Z",
+   "theme": "space"
   }
  ],
  "scheduled": [
-  "2026-12-29T17:05:00Z",
-  "2026-12-30T17:02:00Z",
   "2026-12-31T16:56:00Z",
   "2027-01-01T17:05:00Z",
-  "2027-01-02T15:05:00Z"
+  "2027-01-02T15:05:00Z",
+  "2027-01-03T15:02:00Z"
  ],
  "log": [
   {
@@ -632,19 +638,14 @@
    "t": "2026-12-31T14:31:30Z",
    "id": "LcPZsJO2GkI",
    "title": "strange facts about the world: Africa Map Surprise"
+  },
+  {
+   "t": "2027-01-01T17:36:26Z",
+   "id": "vSE6yw0qW8A",
+   "title": "Space Facts Shorts: The Zero Gravity Illusion"
   }
  ],
  "gfx_hist": [
-  "orbit:Mercury/Red Blood Cell/Earth/120-DAY LIFESPAN",
-  "globe:100,000 KM NETWORK",
-  "city3d:0 cells remaining",
-  "kinetic_text:",
-  "kinetic_text:",
-  "city3d:Bone marrow factory",
-  "big_number:red blood cells",
-  "orbit:Lifespan/CELLULAR LIFESPAN",
-  "globe:OXYGEN DELIVERY",
-  "bars3d:Current Blood/Without Replacements",
   "kinetic_text:",
   "city3d:37 trillion cells",
   "flow:STEP BY STEP",
@@ -784,7 +785,17 @@
   "bars3d:Maine/Florida",
   "map_compare:morocco/maine/MOROCCO VS MAINE",
   "flow:STEP BY STEP",
-  "kinetic_text:"
+  "kinetic_text:",
+  "kinetic_text:",
+  "bars3d:Earth Surface/250 Miles Orbit",
+  "planets3d:Earth",
+  "globe:ORBITAL DRIFT",
+  "newton_cannon:",
+  "globe:CURVING HORIZON",
+  "bars3d:Fighter Jet/Rifle Bullet/Orbital Speed",
+  "orbit:Space Station/CLOSED ORBIT",
+  "planets3d:Earth",
+  "orbit:Station/Moon/EARTH SYSTEM"
  ],
- "gfx_bg": "grid"
+ "gfx_bg": "rays"
 }
